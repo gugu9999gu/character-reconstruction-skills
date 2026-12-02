@@ -1,0 +1,5 @@
+interface:
+  display_name: "원본 모발 재현과 물리 검증"
+  short_description: "두 회전 영상을 정합해 Blender 가이드 가닥과 충돌을 검증합니다"
+  default_prompt: "Use $reference-hair-groom to pair reference orbits and test a strand-based Blender groom."
+

@@ -1,0 +1,5 @@
+interface:
+  display_name: "단일 얼굴의 다중 시점 복원"
+  short_description: "한 얼굴 메시의 입체 형상과 피부 재질을 여러 시점에서 검증합니다"
+  default_prompt: "Use $multiview-head-reconstruction to reconstruct a fixed face and compare withheld views against source frames."
+

@@ -1,0 +1,5 @@
+interface:
+  display_name: "캐릭터 원본과 회전 촬영"
+  short_description: "원본 인물과 카메라 방향을 잠그고 실제 회전 프레임을 선별합니다"
+  default_prompt: "Use $identity-orbit-capture to prepare a calibrated character orbit from an approved identity reference."
+

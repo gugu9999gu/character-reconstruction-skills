@@ -1,0 +1,5 @@
+interface:
+  display_name: "신체 웨이트와 모션 검증"
+  short_description: "신체 바인딩을 검사하고 같은 모캡 테이크에서 변형과 반동을 평가합니다"
+  default_prompt: "Use $body-weights-and-motion to fit a shared body rig and verify deformation against matched motion."
+
