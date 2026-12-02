@@ -14,3 +14,4 @@ description: 캐릭터의 얼굴과 전신 기준을 고정하고 이미지 생�
 5. `scripts/select_views.py cameras.csv views.json --step 15 --tolerance 7.5`로 수평각 격자에 대응하는 실제 프레임을 선택한다. CSV에는 frame,yaw,pitch,roll과 선택적으로 quality(0~1)를 둔다. 재투영과 원본 3연속 프레임을 보고 각도를 검증한다. 미해결 각도는 원본에서 다시 찾는다.
 6. 원본, 참조 파일, 설정, 측정한 각도와 불확실성, 별도 검증 뷰를 비공개 프로젝트에 남긴다. 기존 검수자의 승인 인용·범위·버전이 확인된 경우에만 레시피를 승인 기록에 추가한다.
 
+시안이나 회전 영상, 3D 생성 요청에는 [생성 예시와 입력 관리](references/generation.md)를 적용한다.
